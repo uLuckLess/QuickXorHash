@@ -1,0 +1,40 @@
+# ==========================================
+# Visual Studio / MSBuild Common Artifacts
+# ==========================================
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+obj/
+bin/
+
+# ==========================================
+# C++ Specific Cache and User Configuration
+# ==========================================
+*.user
+*.suo
+*.db
+*.opendb
+*.sdf
+*.tlog
+*.log
+*.ipch
+
+# ==========================================
+# C# / .NET Specific Artifacts
+# ==========================================
+*.userprefs
+*.pidb
+.sconsign.dblite
+AppPackages/
+BundleArtifacts/
+_ReSharper*/
+
+# ==========================================
+# Packages & Dependencies
+# ==========================================
+packages/
+.nuget/
